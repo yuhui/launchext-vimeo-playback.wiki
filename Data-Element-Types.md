@@ -121,8 +121,8 @@
   </tr>
   <tr>
     <td>Video Volume</td>
-    <td>The player's current volume between <code>0</code> and <code>100</code>.</td>
-    <td>Integer</td>
+    <td>The player's current volume between <code>0</code> and <code>1</code>.</td>
+    <td>Floating point number</td>
     <td>&nbsp;</td>
   </tr>
 </table>
