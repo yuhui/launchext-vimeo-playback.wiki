@@ -4,7 +4,7 @@ In your web page's code that loads the Vimeo video dynamically, add a Custom Eve
 
 ```javascript
 var vimeoVideo = document.createElement('iframe');
-vimeoVideo.src = "https://www.vimeo.com/..."; // the Vimeo embed URL
+vimeoVideo.src = "https://player.vimeo.com/video/..."; // the Vimeo embed URL
 
 /** START important code to add */
 vimeoVideo.addEventListener('load', function() {
