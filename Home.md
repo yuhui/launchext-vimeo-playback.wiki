@@ -1,4 +1,4 @@
-![[Vimeo Playback extension icon]](https://github.com/yuhui/launchext-vimeo-playback/blob/master/app-icon%20192x192.jpg?raw=true)
+![[Vimeo Playback extension icon]](https://github.com/yuhui/launchext-vimeo-playback/blob/main/app-icon%20192x192.jpg?raw=true)
 
 # Introduction
 
